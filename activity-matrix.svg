@@ -3667,9 +3667,19 @@
           width="12" 
           height="12" 
           rx="2" 
-          fill="#eab308"
+          fill="#22c55e"
         >
-          <title>6 commits el 2026-12-08</title>
+          <title>32 commits el 2026-12-08</title>
+        </rect>
+        <rect 
+          x="842" 
+          y="58" 
+          width="12" 
+          height="12" 
+          rx="2" 
+          fill="#22c55e"
+        >
+          <title>8 commits el 2026-12-09</title>
         </rect></g>
   <!-- Leyenda inferior -->
   <g transform="translate(10, 130)" font-size="10" fill="#94a3b8">
